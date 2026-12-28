@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "vorhand-eroeffnung",
+  "name": "Vorhand Eröffnung",
+  "category": "technique",
+  "duration": "5m",
+  "diagram": {
+    "arrows": [
+      {
+        "from": [-60, 120],
+        "to": [60, -125],
+        "n": 1,
+        "spin": ["back"]
+      },
+      {
+        "from": [70, -120],
+        "to": [-50, 125],
+        "n": 2,
+        "spin": ["top"]
+      },
+      {
+        "from": [70, -120],
+        "to": [65, 130],
+        "n": 3,
+        "spin": ["top"]
+      }
+    ]
+  }
+}

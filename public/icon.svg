@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512">
+  <path fill="#EDEDEA" d="M18,18H90V90H18Z"/>
+  <path fill="#1B4D3E" d="M36,31H72V77H36Z"/>
+  <path fill="#EDEDEA" fill-rule="evenodd" d="M39,34H69V74H39ZM41,36H67V72H41Z"/>
+  <path fill="#8A8A86" d="M30,51.3H78V56.7H30Z"/>
+  <path fill="#EDEDEA" d="M30,52.4H78V55.6H30Z"/>
+  <path fill="#8A8A86" d="M26.4,54a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0ZM74.4,54a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/>
+  <path fill="#EDEDEA" d="M55,65a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z"/>
+</svg>

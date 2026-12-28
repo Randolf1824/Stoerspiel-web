@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "nur-spieler",
+  "name": "Nur Spieler",
+  "category": "technique",
+  "duration": "60m",
+  "diagram": {
+    "players": {
+      "b": [0, 180]
+    }
+  }
+}

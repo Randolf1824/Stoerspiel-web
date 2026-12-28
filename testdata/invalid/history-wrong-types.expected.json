@@ -1,0 +1,117 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "exported_at",
+      "line": 4,
+      "column": 18
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[0]",
+      "line": 6,
+      "column": 5
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[1].uuid",
+      "line": 8,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[1].started_at",
+      "line": 9,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[1].plan_id",
+      "line": 10,
+      "column": 18
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[1].plan_name",
+      "line": 11,
+      "column": 20
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[1].total_duration",
+      "line": 12,
+      "column": 25
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[1].aborted",
+      "line": 13,
+      "column": 18
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[1].partner",
+      "line": 14,
+      "column": 18
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[1].note",
+      "line": 15,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[1].exercises",
+      "line": 16,
+      "column": 20
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[2].exercises[0]",
+      "line": 27,
+      "column": 9
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[2].exercises[1].id",
+      "line": 29,
+      "column": 17
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[2].exercises[1].name",
+      "line": 30,
+      "column": 19
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[2].exercises[1].active",
+      "line": 31,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "entries[2].exercises[1].skipped",
+      "line": 32,
+      "column": 22
+    }
+  ]
+}

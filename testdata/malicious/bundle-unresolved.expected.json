@@ -1,0 +1,17 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "ref.unresolved",
+      "path": "plan.entries[0].exercise",
+      "line": 4,
+      "column": 61
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[0]"
+    }
+  ]
+}

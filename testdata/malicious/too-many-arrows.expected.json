@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.too_many",
+      "path": "diagram.arrows",
+      "line": 8,
+      "column": 25
+    }
+  ]
+}

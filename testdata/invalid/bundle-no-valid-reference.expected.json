@@ -1,0 +1,12 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "id.invalid",
+      "path": "plan.entries[0].exercise",
+      "line": 4,
+      "column": 61
+    }
+  ]
+}

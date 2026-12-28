@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "kind": "schedule",
+  "days": {
+    "tue": "vorhand-grundlagen",
+    "thu": "aufschlag-rueckschlag"
+  }
+}

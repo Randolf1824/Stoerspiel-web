@@ -1,0 +1,13 @@
+{
+  "source": "exercise",
+  "filename": "x.json",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "id.filename_mismatch",
+      "path": "id",
+      "line": 4,
+      "column": 9
+    }
+  ]
+}

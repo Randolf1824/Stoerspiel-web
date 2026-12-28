@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "value.unknown_enum",
+      "path": "category",
+      "line": 6,
+      "column": 15
+    }
+  ]
+}

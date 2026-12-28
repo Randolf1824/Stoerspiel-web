@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "kind": "bundle",
+  "plan": {
+    "id": "abend",
+    "name": "Abend",
+    "entries": [
+      {
+        "exercise": "exercise-1"
+      },
+      {
+        "exercise": "exercise-2"
+      },
+      {
+        "exercise": "exercise-3"
+      },
+      {
+        "exercise": "exercise-4"
+      },
+      {
+        "exercise": "exercise-5"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "exercise-1",
+      "name": "Übung 1",
+      "category": "technique",
+      "duration": "5m",
+      "description": "Zwei Mal quer, einmal lang: 7919."
+    },
+    {
+      "id": "exercise-2",
+      "name": "Übung 2",
+      "category": "technique",
+      "duration": "5m",
+      "description": "Zwei Mal quer, einmal lang: 15838."
+    },
+    {
+      "id": "exercise-3",
+      "name": "Übung 3",
+      "category": "technique",
+      "duration": "5m",
+      "description": "Zwei Mal quer, einmal lang: 23757."
+    },
+    {
+      "id": "exercise-4",
+      "name": "Übung 4",
+      "category": "technique",
+      "duration": "5m",
+      "description": "Zwei Mal quer, einmal lang: 31676."
+    },
+    {
+      "id": "exercise-5",
+      "name": "Übung 5",
+      "category": "technique",
+      "duration": "5m",
+      "description": "Zwei Mal quer, einmal lang: 39595."
+    }
+  ]
+}

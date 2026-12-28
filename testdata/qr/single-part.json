@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "kind": "bundle",
+  "plan": {
+    "id": "abend",
+    "name": "Abend",
+    "entries": [
+      {
+        "exercise": "exercise-1"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "exercise-1",
+      "name": "Übung 1",
+      "category": "technique",
+      "duration": "5m"
+    }
+  ]
+}

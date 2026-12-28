@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "kind": "plan",
+  "id": "p",
+  "name": "P",
+  "entries": [
+    {},
+    {"exercise": "A B", "duration": "61m", "pause_after": "4s"}
+  ]
+}

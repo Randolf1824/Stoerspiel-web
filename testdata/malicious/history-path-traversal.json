@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "kind": "history",
+  "exported_at": "2026-10-22T19:30:00+02:00",
+  "entries": [
+    {
+      "uuid": "3f1c2a9e-7b4d-4e21-9c0a-000000000001",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "../../databases/log",
+      "plan_name": "Grundlagen",
+      "total_duration": "10m",
+      "aborted": false,
+      "exercises": [
+        {
+          "id": "..\\x",
+          "name": "Falkenberg",
+          "active": "10m",
+          "skipped": false
+        }
+      ]
+    }
+  ]
+}

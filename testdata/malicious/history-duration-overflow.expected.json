@@ -1,0 +1,19 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "duration.out_of_range",
+      "path": "entries[0].total_duration",
+      "line": 11,
+      "column": 25
+    },
+    {
+      "severity": "error",
+      "code": "duration.out_of_range",
+      "path": "entries[0].exercises[0].active",
+      "line": 17,
+      "column": 21
+    }
+  ]
+}

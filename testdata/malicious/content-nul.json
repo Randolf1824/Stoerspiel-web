@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "x",
+  "name": "a\u0000.json",
+  "category": "warmup",
+  "duration": "1m"
+}

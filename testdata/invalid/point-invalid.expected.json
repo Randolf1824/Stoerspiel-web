@@ -1,0 +1,33 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "point.invalid",
+      "path": "diagram.players.a",
+      "line": 9,
+      "column": 22
+    },
+    {
+      "severity": "error",
+      "code": "point.invalid",
+      "path": "diagram.players.b",
+      "line": 9,
+      "column": 32
+    },
+    {
+      "severity": "error",
+      "code": "point.invalid",
+      "path": "diagram.arrows[0].from",
+      "line": 11,
+      "column": 16
+    },
+    {
+      "severity": "error",
+      "code": "point.invalid",
+      "path": "diagram.arrows[0].to",
+      "line": 11,
+      "column": 33
+    }
+  ]
+}

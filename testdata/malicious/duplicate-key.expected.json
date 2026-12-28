@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.duplicate_key",
+      "path": "",
+      "line": 5,
+      "column": 3
+    }
+  ]
+}

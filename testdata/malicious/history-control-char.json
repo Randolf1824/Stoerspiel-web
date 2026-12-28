@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "kind": "history",
+  "exported_at": "2026-10-22T19:30:00+02:00",
+  "entries": [
+    {
+      "uuid": "3f1c2a9e-7b4d-4e21-9c0a-000000000001",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "grundlagen",
+      "plan_name": "a\u0000b",
+      "total_duration": "10m",
+      "aborted": false,
+      "partner": "Jonas\nTom",
+      "note": "a\u001b[31m\r\nb",
+      "exercises": [
+        {
+          "id": "falkenberg",
+          "name": "a\u009Bb",
+          "active": "10m",
+          "skipped": false
+        }
+      ]
+    }
+  ]
+}

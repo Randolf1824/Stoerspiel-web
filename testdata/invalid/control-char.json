@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "x",
+  "name": "a\u0007\u0007b",
+  "category": "warmup",
+  "duration": "1m",
+  "description": "line\r\n"
+}

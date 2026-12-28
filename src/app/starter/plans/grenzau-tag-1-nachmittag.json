@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "plan",
+  "id": "grenzau-tag-1-nachmittag",
+  "name": "Grenzau Tag 1 (Nachmittag)",
+  "description": "Das sind die Übungen von Tag 1 (Nachmittag) aus dem Grenzau Lehrgang.",
+  "entries": [
+    {
+      "exercise": "einspielen",
+      "player_switch": true
+    },
+    {
+      "exercise": "2-2-loop",
+      "duration": "10m",
+      "player_switch": true,
+      "pause_after": "2m"
+    },
+    {
+      "exercise": "2-2-endschlag",
+      "duration": "10m",
+      "player_switch": true,
+      "pause_after": "2m"
+    },
+    {
+      "exercise": "vorhand-eroeffnung",
+      "duration": "10m",
+      "player_switch": true
+    }
+  ]
+}

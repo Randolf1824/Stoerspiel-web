@@ -1,0 +1,10 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "json.syntax",
+      "path": ""
+    }
+  ]
+}

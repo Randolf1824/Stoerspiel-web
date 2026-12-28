@@ -1,0 +1,19 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "value.unknown_enum",
+      "path": "diagram.strokes[0].hand",
+      "line": 10,
+      "column": 31
+    },
+    {
+      "severity": "error",
+      "code": "value.unknown_enum",
+      "path": "diagram.strokes[0].stroke",
+      "line": 10,
+      "column": 49
+    }
+  ]
+}

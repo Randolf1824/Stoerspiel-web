@@ -1,0 +1,12 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.control_char",
+      "path": "exercises[1].name",
+      "line": 7,
+      "column": 25
+    }
+  ]
+}

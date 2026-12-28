@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.missing_field",
+      "path": "diagram.strokes[0].stroke",
+      "line": 10,
+      "column": 7
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "kind": "plan",
+  "id": "p",
+  "name": "P",
+  "entries": [
+    {"exercise": "unknown-here", "pause_after": "30s"}
+  ]
+}

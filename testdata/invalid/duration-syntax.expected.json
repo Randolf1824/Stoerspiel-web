@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "duration.syntax",
+      "path": "duration",
+      "line": 7,
+      "column": 15
+    }
+  ]
+}

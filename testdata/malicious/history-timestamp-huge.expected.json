@@ -1,0 +1,12 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[0].started_at",
+      "line": 8,
+      "column": 21
+    }
+  ]
+}

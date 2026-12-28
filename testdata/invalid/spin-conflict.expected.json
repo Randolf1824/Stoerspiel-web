@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "spin.conflict",
+      "path": "diagram.arrows[0].spin",
+      "line": 10,
+      "column": 46
+    }
+  ]
+}

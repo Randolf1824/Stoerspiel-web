@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "vorhand-konter",
+  "name": "Vorhand-Konter",
+  "category": "technique",
+  "duration": "3m",
+  "description": "Diagonal, ruhig und gleichmäßig.",
+  "diagram": {
+    "arrows": [
+      {
+        "from": [
+          40,
+          -150
+        ],
+        "to": [
+          -45,
+          95
+        ],
+        "n": 1,
+        "spin": [
+          "top"
+        ],
+        "both": true
+      }
+    ],
+    "strokes": [
+      {
+        "pos": [
+          40,
+          -170
+        ],
+        "hand": "fh",
+        "stroke": "counter"
+      }
+    ]
+  }
+}

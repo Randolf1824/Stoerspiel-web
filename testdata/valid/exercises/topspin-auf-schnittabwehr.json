@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "topspin-auf-schnittabwehr",
+  "name": "Topspin auf Schnittabwehr",
+  "category": "technique",
+  "play_styles": ["defender"],
+  "duration": "3m",
+  "player_switch": true,
+  "language": "de",
+  "description": "A zieht Topspin, B wehrt aus der Halbdistanz mit Unterschnitt ab.\nErst über die Vorhand, dann über die Rückhand.\nA zieht den Ball mit Unterschnitt nach oben, B hackt ihn flach zurück.",
+  "diagram": {
+    "players": {
+      "a": [45, -185],
+      "b": [-45, 215]
+    },
+    "arrows": [
+      {
+        "from": [55, -155],
+        "to": [-35, 95],
+        "n": 1,
+        "hand": "fh",
+        "stroke": "topspin",
+        "spin": ["top"]
+      },
+      {
+        "from": [-60, 200],
+        "to": [45, -100],
+        "n": 2,
+        "hand": "fh",
+        "stroke": "defense",
+        "spin": ["back"],
+        "bend": 10
+      },
+      {
+        "from": [-45, -155],
+        "to": [35, 95],
+        "n": 3,
+        "hand": "bh",
+        "stroke": "topspin",
+        "spin": ["top"]
+      },
+      {
+        "from": [60, 200],
+        "to": [-45, -100],
+        "n": 4,
+        "hand": "bh",
+        "stroke": "defense",
+        "spin": ["back"],
+        "bend": 10
+      }
+    ]
+  }
+}

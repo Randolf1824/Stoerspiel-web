@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.bidi_char",
+      "path": "name",
+      "line": 5,
+      "column": 11
+    }
+  ]
+}

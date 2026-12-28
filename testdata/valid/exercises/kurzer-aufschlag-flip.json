@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "kurzer-aufschlag-flip",
+  "name": "Kurzer Aufschlag und Flip",
+  "category": "serve_return",
+  "duration": "4m",
+  "player_switch": true,
+  "language": "de",
+  "description": "A schlägt kurz auf und wechselt dabei den Schnitt: Unter-, Ober- oder Seitenschnitt, auch gemischt oder leer.\nB flippt mit der Vorhand in die Rückhand von A.\nA spielt den Ball mit der Rückhand weiter, danach frei.",
+  "diagram": {
+    "players": {
+      "a": [-60, -180],
+      "b": [0, 165]
+    },
+    "arrows": [
+      {
+        "from": [-55, -150],
+        "to": [15, 40],
+        "n": 1,
+        "hand": "fh",
+        "stroke": "serve",
+        "spin": ["back", "side"]
+      },
+      {
+        "from": [10, 45],
+        "to": [-45, -105],
+        "n": 2,
+        "hand": "fh",
+        "stroke": "flip",
+        "spin": ["top"]
+      },
+      {
+        "from": [-50, -150],
+        "to": [40, 95],
+        "n": 3,
+        "hand": "bh",
+        "stroke": "counter",
+        "spin": ["top"]
+      }
+    ]
+  }
+}

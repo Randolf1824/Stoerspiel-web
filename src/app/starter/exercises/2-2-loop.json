@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "2-2-loop",
+  "name": "2-2 (Loop)",
+  "category": "footwork",
+  "duration": "7m",
+  "description": "Jeweils 2 in die Rückhand und dann 2 in die Vorhand, dabei wird versucht so viele Wiederholungen wie möglich zu schaffen.",
+  "diagram": {
+    "arrows": [
+      {
+        "from": [63, 117],
+        "to": [-54, -110],
+        "n": 1,
+        "spin": ["top"],
+        "both": true,
+        "times": 2
+      },
+      {
+        "from": [63, 117],
+        "to": [57, -108],
+        "n": 3,
+        "spin": ["top"],
+        "both": true,
+        "times": 2
+      }
+    ],
+    "strokes": [
+      {
+        "pos": [-25, -105],
+        "hand": "bh",
+        "stroke": "topspin"
+      },
+      {
+        "pos": [83, -111],
+        "hand": "fh",
+        "stroke": "topspin"
+      },
+      {
+        "pos": [100, 115],
+        "hand": "bh",
+        "stroke": "block"
+      }
+    ]
+  }
+}

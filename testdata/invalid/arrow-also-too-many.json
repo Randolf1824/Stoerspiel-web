@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "x",
+  "name": "X",
+  "category": "warmup",
+  "duration": "1m",
+  "diagram": {
+    "arrows": [
+      {"from": [0, -100], "to": [0, 100], "n": 1, "also": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]}
+    ]
+  }
+}

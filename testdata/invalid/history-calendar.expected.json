@@ -1,0 +1,40 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "exported_at",
+      "line": 4,
+      "column": 18
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[0].started_at",
+      "line": 8,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[1].started_at",
+      "line": 24,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[2].started_at",
+      "line": 40,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[3].started_at",
+      "line": 56,
+      "column": 21
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "kind": "plan",
+  "id": "grenzau-tag-1-vormittag",
+  "name": "Grenzau Tag 1 (Vormittag)",
+  "description": "Die Übungen von Tag 1 (Vormittag) aus dem Grenzau Lehrgang.",
+  "entries": [
+    {
+      "exercise": "einspielen",
+      "player_switch": true
+    },
+    {
+      "exercise": "klein-gross-loop",
+      "duration": "10m",
+      "player_switch": true,
+      "pause_after": "2m"
+    },
+    {
+      "exercise": "klein-gross-endschlag",
+      "duration": "10m",
+      "player_switch": true,
+      "pause_after": "2m"
+    },
+    {
+      "exercise": "topspin-vorhand-mit-endschlag",
+      "duration": "10m",
+      "player_switch": true
+    }
+  ]
+}

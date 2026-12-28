@@ -1,0 +1,19 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "schema.unknown_field",
+      "path": "plan.format",
+      "line": 4,
+      "column": 68
+    },
+    {
+      "severity": "warning",
+      "code": "schema.unknown_field",
+      "path": "exercises[0].kind",
+      "line": 6,
+      "column": 70
+    }
+  ]
+}

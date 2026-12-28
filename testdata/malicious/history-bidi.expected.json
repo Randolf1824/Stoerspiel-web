@@ -1,0 +1,33 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.bidi_char",
+      "path": "entries[0].plan_name",
+      "line": 10,
+      "column": 20
+    },
+    {
+      "severity": "error",
+      "code": "security.bidi_char",
+      "path": "entries[0].partner",
+      "line": 13,
+      "column": 18
+    },
+    {
+      "severity": "error",
+      "code": "security.bidi_char",
+      "path": "entries[0].note",
+      "line": 14,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "security.bidi_char",
+      "path": "entries[0].exercises[0].name",
+      "line": 18,
+      "column": 19
+    }
+  ]
+}

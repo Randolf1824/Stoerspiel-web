@@ -1,0 +1,19 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "value.out_of_range",
+      "path": "diagram.markers[0].pos[0]",
+      "line": 8,
+      "column": 36
+    },
+    {
+      "severity": "error",
+      "code": "value.out_of_range",
+      "path": "diagram.markers[0].pos[1]",
+      "line": 8,
+      "column": 48
+    }
+  ]
+}

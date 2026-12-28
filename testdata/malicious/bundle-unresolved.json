@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "kind": "bundle",
+  "plan": {"id": "p", "name": "P", "entries": [{"exercise": "b"}]},
+  "exercises": [
+    {"id": "a", "name": "X", "category": "warmup", "duration": "1m"}
+  ]
+}

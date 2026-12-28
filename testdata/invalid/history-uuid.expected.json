@@ -1,0 +1,54 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "uuid.invalid",
+      "path": "entries[0].uuid",
+      "line": 7,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "uuid.invalid",
+      "path": "entries[1].uuid",
+      "line": 23,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "uuid.invalid",
+      "path": "entries[2].uuid",
+      "line": 39,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "uuid.invalid",
+      "path": "entries[3].uuid",
+      "line": 55,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "uuid.invalid",
+      "path": "entries[4].uuid",
+      "line": 71,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "uuid.invalid",
+      "path": "entries[5].uuid",
+      "line": 87,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "uuid.invalid",
+      "path": "entries[6].uuid",
+      "line": 103,
+      "column": 15
+    }
+  ]
+}

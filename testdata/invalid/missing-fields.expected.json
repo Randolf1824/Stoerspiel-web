@@ -1,0 +1,33 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.missing_field",
+      "path": "id",
+      "line": 1,
+      "column": 1
+    },
+    {
+      "severity": "error",
+      "code": "schema.missing_field",
+      "path": "name",
+      "line": 1,
+      "column": 1
+    },
+    {
+      "severity": "error",
+      "code": "schema.missing_field",
+      "path": "category",
+      "line": 1,
+      "column": 1
+    },
+    {
+      "severity": "error",
+      "code": "schema.missing_field",
+      "path": "duration",
+      "line": 1,
+      "column": 1
+    }
+  ]
+}

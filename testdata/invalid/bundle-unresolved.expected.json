@@ -1,0 +1,12 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "ref.unresolved",
+      "path": "plan.entries[1].exercise",
+      "line": 4,
+      "column": 80
+    }
+  ]
+}

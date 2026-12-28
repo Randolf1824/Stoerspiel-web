@@ -1,0 +1,145 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[0].started_at",
+      "line": 8,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[1].started_at",
+      "line": 24,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[2].started_at",
+      "line": 40,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[3].started_at",
+      "line": 56,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[4].started_at",
+      "line": 72,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[5].started_at",
+      "line": 88,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[6].started_at",
+      "line": 104,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[7].started_at",
+      "line": 120,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[8].started_at",
+      "line": 136,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[9].started_at",
+      "line": 152,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[10].started_at",
+      "line": 168,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[11].started_at",
+      "line": 184,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[12].started_at",
+      "line": 200,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[13].started_at",
+      "line": 216,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[14].started_at",
+      "line": 232,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[15].started_at",
+      "line": 248,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[16].started_at",
+      "line": 264,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[17].started_at",
+      "line": 280,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[18].started_at",
+      "line": 296,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "timestamp.invalid",
+      "path": "entries[19].started_at",
+      "line": 312,
+      "column": 21
+    }
+  ]
+}

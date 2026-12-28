@@ -1,0 +1,33 @@
+{
+  "source": "plan",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.missing_field",
+      "path": "entries[0].exercise",
+      "line": 7,
+      "column": 5
+    },
+    {
+      "severity": "error",
+      "code": "id.invalid",
+      "path": "entries[1].exercise",
+      "line": 8,
+      "column": 18
+    },
+    {
+      "severity": "error",
+      "code": "duration.out_of_range",
+      "path": "entries[1].duration",
+      "line": 8,
+      "column": 37
+    },
+    {
+      "severity": "error",
+      "code": "duration.out_of_range",
+      "path": "entries[1].pause_after",
+      "line": 8,
+      "column": 59
+    }
+  ]
+}

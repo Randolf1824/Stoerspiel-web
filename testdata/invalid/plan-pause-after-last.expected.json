@@ -1,0 +1,12 @@
+{
+  "source": "plan",
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "plan.pause_after_last",
+      "path": "entries[0].pause_after",
+      "line": 7,
+      "column": 49
+    }
+  ]
+}

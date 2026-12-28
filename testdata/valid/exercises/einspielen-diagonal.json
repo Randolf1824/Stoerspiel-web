@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "einspielen-diagonal",
+  "name": "Einspielen diagonal",
+  "category": "warmup",
+  "duration": "3m",
+  "player_switch": true,
+  "language": "de",
+  "description": "A zieht lockeren Topspin, B blockt.\nErst Vorhand diagonal, nach der Hälfte der Zeit Rückhand diagonal.\nGleichmäßiges Tempo, erst den Rhythmus finden.",
+  "diagram": {
+    "players": {
+      "a": [45, -180],
+      "b": [-45, 180]
+    },
+    "arrows": [
+      {
+        "from": [55, -150],
+        "to": [-40, 95],
+        "n": 1,
+        "hand": "fh",
+        "stroke": "topspin",
+        "spin": ["top"],
+        "bend": 12
+      },
+      {
+        "from": [-55, 145],
+        "to": [40, -95],
+        "n": 2,
+        "hand": "fh",
+        "stroke": "block",
+        "spin": ["top"],
+        "bend": 12
+      },
+      {
+        "from": [-55, -150],
+        "to": [40, 95],
+        "n": 3,
+        "hand": "bh",
+        "stroke": "topspin",
+        "spin": ["top"],
+        "bend": 12
+      },
+      {
+        "from": [55, 145],
+        "to": [-40, -95],
+        "n": 4,
+        "hand": "bh",
+        "stroke": "block",
+        "spin": ["top"],
+        "bend": 12
+      }
+    ]
+  }
+}

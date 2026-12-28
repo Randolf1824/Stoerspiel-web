@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "kind": "history",
+  "exported_at": "2026-10-22T19:30:00+02:00",
+  "entries": [
+    {
+      "uuid": "3f1c2a9e-7b4d-4e21-9c0a-000000000001",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "grundlagen",
+      "plan_name": "Grundlagen",
+      "total_duration": "1440m1s",
+      "aborted": false,
+      "exercises": [
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "1441m",
+          "skipped": false
+        },
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "0m0s",
+          "skipped": false
+        },
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "1h",
+          "skipped": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "plan",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "id.invalid",
+      "path": "entries[0].exercise",
+      "line": 1,
+      "column": 80
+    }
+  ]
+}

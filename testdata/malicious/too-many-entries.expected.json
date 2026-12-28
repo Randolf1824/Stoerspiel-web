@@ -1,0 +1,12 @@
+{
+  "source": "plan",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.too_many",
+      "path": "entries",
+      "line": 6,
+      "column": 14
+    }
+  ]
+}

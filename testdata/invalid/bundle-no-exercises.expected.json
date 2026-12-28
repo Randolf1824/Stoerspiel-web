@@ -1,0 +1,12 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "exercises",
+      "line": 5,
+      "column": 16
+    }
+  ]
+}

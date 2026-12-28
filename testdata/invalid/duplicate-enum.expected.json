@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "value.duplicate_enum",
+      "path": "diagram.arrows[0].spin[1]",
+      "line": 10,
+      "column": 54
+    }
+  ]
+}

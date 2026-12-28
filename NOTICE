@@ -1,0 +1,21 @@
+Störspiel
+Copyright (C) 2026 Randy Bartels
+
+Dieses Programm ist freie Software: Sie können es unter den Bedingungen der
+GNU General Public License, Version 3 oder (nach Ihrer Wahl) jeder späteren
+Version, weitergeben und/oder modifizieren. Siehe die Datei LICENSE.
+
+Zusätzliche Bedingung nach GPL-3.0 §7(b) (Namensnennung):
+Wer den Code oder Teile davon weitergibt oder in eigene Projekte übernimmt,
+muss diese Urheberangabe erhalten und in der Oberfläche oder Dokumentation des
+abgeleiteten Werks sichtbar nennen:
+
+  "Enthält Code aus Störspiel von Randy Bartels,
+   https://gitea.home.rholab.de/Randy/Stoerspiel"
+
+Drittkomponenten (Web-App)
+- Vue, Vue Router, qrcode-generator, fflate, Tailwind CSS: MIT License
+- jsQR: Apache License 2.0
+- Archivo (Schrift), SIL Open Font License 1.1 – siehe licenses/Archivo-OFL.txt
+- JSONTestSuite (nur Testdaten, Nicolas Seriot), MIT – siehe licenses/JSONTestSuite-MIT.txt
+  Die Lizenztexte liegen in der App unter Einstellungen → Über (src/app/pages/home/licences/).

@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "json.not_integer",
+      "path": "",
+      "line": 2,
+      "column": 13
+    }
+  ]
+}

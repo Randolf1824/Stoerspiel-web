@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "rueckhand-kontern",
+  "name": "Rückhand Kontern",
+  "category": "warmup",
+  "duration": "3m",
+  "player_switch": true,
+  "language": "de",
+  "description": "A und B kontern den Ball hin und her, dabei wird versucht möglichst viele Ballwechsel zu schaffen.",
+  "diagram": {
+    "players": {
+      "a": [45, -180],
+      "b": [-45, 180]
+    },
+    "arrows": [
+      {
+        "from": [55, 115],
+        "to": [-45, -105],
+        "spin": ["top"],
+        "both": true
+      }
+    ],
+    "strokes": [
+      {
+        "pos": [20, 115],
+        "hand": "bh",
+        "stroke": "counter"
+      },
+      {
+        "pos": [0, -100],
+        "hand": "bh",
+        "stroke": "counter"
+      }
+    ]
+  }
+}

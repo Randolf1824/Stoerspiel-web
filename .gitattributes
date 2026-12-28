@@ -1,0 +1,2 @@
+# Test data must be checked out byte for byte.
+testdata/** -text

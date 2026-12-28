@@ -1,0 +1,36 @@
+{
+  "name": "stoerspiel-web",
+  "version": "1.0.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "vue": "3.5.48",
+    "vue-router": "5.7.7",
+    "qrcode-generator": "2.0.4",
+    "jsqr": "1.4.0",
+    "fflate": "0.8.4",
+    "@fontsource-variable/archivo": "6.0.1"
+  },
+  "devDependencies": {
+    "vite": "8.4.6",
+    "@vitejs/plugin-vue": "6.1.2",
+    "typescript": "6.0.3",
+    "vue-tsc": "3.4.5",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/vite": "4.3.5",
+    "vitest": "5.1.2",
+    "@vue/test-utils": "2.6.0",
+    "jsdom": "31.3.0",
+    "fake-indexeddb": "6.2.9",
+    "@types/node": "26.6.12",
+    "playwright": "1.66.1"
+  }
+}

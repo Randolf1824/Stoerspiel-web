@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "klein-gross-loop",
+  "name": "Klein-Groß (Loop)",
+  "category": "footwork",
+  "rubbers": ["inverted", "short_pips", "medium_pips"],
+  "duration": "7m",
+  "description": "RH Mitte RH VH im Loop, dabei wird versucht so viele Wiederholungen wie möglich zu schaffen.",
+  "diagram": {
+    "arrows": [
+      {
+        "from": [56, 122],
+        "to": [-61, -125],
+        "n": 1,
+        "spin": ["top"],
+        "also": [3]
+      },
+      {
+        "from": [56, 122],
+        "to": [2, -127],
+        "n": 2,
+        "spin": ["top"]
+      },
+      {
+        "from": [56, 122],
+        "to": [66, -129],
+        "n": 4,
+        "spin": ["top"]
+      }
+    ],
+    "strokes": [
+      {
+        "pos": [84, 117],
+        "hand": "bh",
+        "stroke": "block"
+      },
+      {
+        "pos": [93, -115],
+        "hand": "fh",
+        "stroke": "topspin"
+      },
+      {
+        "pos": [-84, -87],
+        "hand": "bh",
+        "stroke": "topspin"
+      },
+      {
+        "pos": [22, -87],
+        "hand": "fh",
+        "stroke": "topspin"
+      }
+    ]
+  }
+}

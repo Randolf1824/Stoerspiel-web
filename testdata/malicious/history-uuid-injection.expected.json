@@ -1,0 +1,12 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "uuid.invalid",
+      "path": "entries[0].uuid",
+      "line": 7,
+      "column": 15
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.control_char",
+      "path": "description",
+      "line": 8,
+      "column": 18
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "topspin-auf-unterschnitt",
+  "name": "Topspin auf Unterschnitt",
+  "category": "technique",
+  "duration": "3m",
+  "player_switch": true,
+  "language": "de",
+  "description": "B schupft lang mit Unterschnitt in die Vorhand von A.\nA zieht Vorhand-Topspin diagonal. B blockt, A fängt den Ball, dann beginnt die Folge neu.\nAus den Beinen nach oben ziehen.",
+  "diagram": {
+    "players": {
+      "a": [60, -185],
+      "b": [-45, 180]
+    },
+    "arrows": [
+      {
+        "from": [-40, 145],
+        "to": [45, -118],
+        "n": 1,
+        "hand": "fh",
+        "stroke": "push",
+        "spin": ["back"]
+      },
+      {
+        "from": [55, -155],
+        "to": [-40, 100],
+        "n": 2,
+        "hand": "fh",
+        "stroke": "topspin",
+        "spin": ["top"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "format",
+      "line": 2,
+      "column": 13
+    }
+  ]
+}

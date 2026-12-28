@@ -1,0 +1,12 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[1]",
+      "line": 7,
+      "column": 5
+    }
+  ]
+}

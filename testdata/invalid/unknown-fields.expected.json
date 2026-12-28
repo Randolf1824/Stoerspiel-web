@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "schema.unknown_field",
+      "path": "nmae",
+      "line": 6,
+      "column": 3
+    }
+  ]
+}

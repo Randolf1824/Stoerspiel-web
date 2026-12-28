@@ -1,0 +1,19 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.too_many",
+      "path": "diagram.arrows",
+      "line": 9,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "value.out_of_range",
+      "path": "diagram.arrows[50].to[1]",
+      "line": 60,
+      "column": 34
+    }
+  ]
+}

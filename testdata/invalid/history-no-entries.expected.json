@@ -1,0 +1,12 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.missing_field",
+      "path": "entries",
+      "line": 1,
+      "column": 1
+    }
+  ]
+}

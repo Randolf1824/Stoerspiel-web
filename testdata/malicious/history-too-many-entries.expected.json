@@ -1,0 +1,12 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.too_many",
+      "path": "entries",
+      "line": 5,
+      "column": 14
+    }
+  ]
+}

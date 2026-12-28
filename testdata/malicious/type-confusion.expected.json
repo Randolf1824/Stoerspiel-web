@@ -1,0 +1,19 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "name",
+      "line": 5,
+      "column": 11
+    },
+    {
+      "severity": "error",
+      "code": "schema.wrong_type",
+      "path": "duration",
+      "line": 7,
+      "column": 15
+    }
+  ]
+}

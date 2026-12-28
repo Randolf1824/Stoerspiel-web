@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "topspin-auf-schnittabwehr-rueckhand",
+  "name": "Topspin auf Schnittabwehr (Rückhand)",
+  "category": "technique",
+  "play_styles": ["defender"],
+  "rubbers": ["inverted", "short_pips", "medium_pips", "long_pips"],
+  "duration": "5m",
+  "player_switch": true,
+  "language": "de",
+  "description": "A zieht Topspin, B wehrt aus der Halbdistanz mit Unterschnitt ab.",
+  "diagram": {
+    "players": {
+      "a": [45, -185],
+      "b": [-45, 215]
+    },
+    "arrows": [
+      {
+        "from": [48, 110],
+        "to": [-42, -116],
+        "n": 1,
+        "spin": ["top"]
+      },
+      {
+        "from": [-58, -105],
+        "to": [36, 113],
+        "n": 2,
+        "spin": ["back"]
+      }
+    ],
+    "strokes": [
+      {
+        "pos": [70, 91],
+        "hand": "bh",
+        "stroke": "topspin"
+      },
+      {
+        "pos": [-79, -72],
+        "hand": "bh",
+        "stroke": "defense"
+      }
+    ]
+  }
+}

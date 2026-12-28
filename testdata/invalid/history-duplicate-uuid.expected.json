@@ -1,0 +1,26 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "history.duplicate_uuid",
+      "path": "entries[2].uuid",
+      "line": 39,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "history.duplicate_uuid",
+      "path": "entries[3].uuid",
+      "line": 55,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "id.invalid",
+      "path": "entries[3].plan_id",
+      "line": 57,
+      "column": 18
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "schema.unknown_field",
+      "path": "device",
+      "line": 25,
+      "column": 3
+    },
+    {
+      "severity": "warning",
+      "code": "schema.unknown_field",
+      "path": "entries[0].mood",
+      "line": 22,
+      "column": 7
+    },
+    {
+      "severity": "warning",
+      "code": "schema.unknown_field",
+      "path": "entries[0].exercises[0].rating",
+      "line": 19,
+      "column": 11
+    }
+  ]
+}

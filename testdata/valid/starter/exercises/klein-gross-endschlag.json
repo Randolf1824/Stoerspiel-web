@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "klein-gross-endschlag",
+  "name": "Klein-Groß (Endschlag)",
+  "category": "footwork",
+  "rubbers": ["inverted", "short_pips", "medium_pips"],
+  "duration": "7m",
+  "description": "RH Mitte RH VH RH VH. Der letzte Schlag ist ein Endschlag.",
+  "diagram": {
+    "arrows": [
+      {
+        "from": [56, 122],
+        "to": [-61, -125],
+        "n": 1,
+        "spin": ["top"],
+        "also": [3, 5]
+      },
+      {
+        "from": [56, 122],
+        "to": [2, -127],
+        "n": 2,
+        "spin": ["top"]
+      },
+      {
+        "from": [56, 122],
+        "to": [66, -129],
+        "n": 4,
+        "spin": ["top"],
+        "also": [6]
+      }
+    ],
+    "strokes": [
+      {
+        "pos": [84, 117],
+        "hand": "bh",
+        "stroke": "block"
+      },
+      {
+        "pos": [113, -5],
+        "hand": "fh",
+        "stroke": "topspin"
+      },
+      {
+        "pos": [-84, -87],
+        "hand": "bh",
+        "stroke": "topspin"
+      },
+      {
+        "pos": [22, -87],
+        "hand": "fh",
+        "stroke": "topspin"
+      }
+    ]
+  }
+}

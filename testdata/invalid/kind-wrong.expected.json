@@ -1,0 +1,12 @@
+{
+  "source": "plan",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.wrong_kind",
+      "path": "kind",
+      "line": 3,
+      "column": 11
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "duration.out_of_range",
+      "path": "entries[0].total_duration",
+      "line": 11,
+      "column": 25
+    },
+    {
+      "severity": "error",
+      "code": "duration.out_of_range",
+      "path": "entries[0].exercises[0].active",
+      "line": 17,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "duration.syntax",
+      "path": "entries[0].exercises[1].active",
+      "line": 23,
+      "column": 21
+    },
+    {
+      "severity": "error",
+      "code": "duration.syntax",
+      "path": "entries[0].exercises[2].active",
+      "line": 29,
+      "column": 21
+    }
+  ]
+}

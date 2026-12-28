@@ -1,0 +1,333 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Design tokens (.claude/docs/design-system/tokens.json and design-projekt.md). The only file with colour values. */
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wght.css';
+
+/* Wide window (SPEC 6.11). */
+@custom-variant wide (@media (min-width: 840px) and (min-height: 480px));
+/* The desktop layout of the web app (SPEC 11.5). */
+@custom-variant desk (@media (min-width: 1200px) and (min-height: 480px));
+@custom-variant short (@media (orientation: landscape) and (max-height: 479px));
+
+/*
+ * The side padding of a desktop page: the content stays 1200 px wide while the page and its scroll bar reach the edge
+ * of the window. The percentage is of the width where it is used.
+ */
+:root {
+  --column: max(2.5rem, calc((100% - 75rem) / 2 + 2.5rem));
+  color-scheme: light;
+  --c-bg: #ededea;
+  --c-ink: #0b0b0b;
+  --c-mute: #5e5e5b;
+  --c-rule: #d3d3cf;
+  --c-button-bg: #0b0b0b;
+  --c-button-fg: #ededea;
+  --c-accent: #1b4d3e;
+  --c-red: #d7001a;
+  --c-on-red: #ededea;
+  --c-overlay: #ededea;
+  --c-overlay-edge: #ededea;
+  --c-scrim: rgb(11 11 11 / 0.42);
+  --c-handle: #b5b5b1;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --c-bg: #0b0b0b;
+  --c-ink: #ededea;
+  --c-mute: #9e9e9b;
+  --c-rule: #2a2a29;
+  --c-button-bg: #ededea;
+  --c-button-fg: #0b0b0b;
+  --c-accent: #3e8e6e;
+  --c-red: #f23b45;
+  --c-on-red: #0b0b0b;
+  --c-overlay: #161615;
+  --c-overlay-edge: #2a2a29;
+  --c-scrim: rgb(0 0 0 / 0.62);
+  --c-handle: #5e5e5b;
+}
+
+/* "As the system says": the same values as above. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light'], [data-theme='dark']) {
+    color-scheme: dark;
+    --c-bg: #0b0b0b;
+    --c-ink: #ededea;
+    --c-mute: #9e9e9b;
+    --c-rule: #2a2a29;
+    --c-button-bg: #ededea;
+    --c-button-fg: #0b0b0b;
+    --c-accent: #3e8e6e;
+    --c-red: #f23b45;
+    --c-on-red: #0b0b0b;
+    --c-overlay: #161615;
+    --c-overlay-edge: #2a2a29;
+    --c-scrim: rgb(0 0 0 / 0.62);
+    --c-handle: #5e5e5b;
+  }
+}
+
+@theme {
+  --color-*: initial;
+  --font-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --ease-*: initial;
+
+  --font-sans: 'Archivo Variable', 'Instrument Sans', system-ui, sans-serif;
+
+  /* dp do not grow with the font size, only text does. */
+  --spacing: 4px;
+  --radius-md: 10px;
+  --radius-thumb: 6px;
+  --radius-box: 4px;
+  --radius-table: 0px;
+  --radius-round: 50%;
+
+  /* Sizes in rem so that a large browser font works. Only headings are bold. */
+  --text-display: 2.5rem;
+  --text-display--line-height: 2.75rem;
+  --text-display--font-weight: 640;
+  --text-display--letter-spacing: -0.01em;
+  --text-title: 2.125rem;
+  --text-title--line-height: 2.4375rem;
+  --text-title--font-weight: 640;
+  --text-title--letter-spacing: -0.01em;
+  --text-card-title: 1.625rem;
+  --text-card-title--line-height: 1.9375rem;
+  --text-card-title--font-weight: 640;
+  --text-section: 1.3125rem;
+  --text-section--line-height: 1.6875rem;
+  --text-section--font-weight: 640;
+  --text-counter: 1.3125rem;
+  --text-counter--line-height: 1.6875rem;
+  --text-counter--font-weight: 400;
+  --text-next: 1.1875rem;
+  --text-next--line-height: 1.5rem;
+  --text-next--font-weight: 560;
+  /* Capped at 120 dp (design system 0013). */
+  --text-timer: min(6.5rem, 120px);
+  --text-timer--line-height: 1;
+  --text-timer--font-weight: 400;
+  --text-timer--letter-spacing: -0.02em;
+  --text-figure: 1.75rem;
+  --text-figure--line-height: 2.125rem;
+  --text-figure--font-weight: 400;
+  --text-index: 1.125rem;
+  --text-index--line-height: 1.375rem;
+  --text-index--font-weight: 400;
+  --text-button: 1.0625rem;
+  --text-button--line-height: 1.375rem;
+  --text-button--font-weight: 500;
+  --text-body: 1rem;
+  --text-body--line-height: 1.375rem;
+  --text-body--font-weight: 400;
+  --text-body-small: 0.9375rem;
+  --text-body-small--line-height: 1.4375rem;
+  --text-body-small--font-weight: 400;
+  --text-chip: 0.875rem;
+  --text-chip--line-height: 1.25rem;
+  --text-chip--font-weight: 400;
+  --text-meta: 0.8125rem;
+  --text-meta--line-height: 1.125rem;
+  --text-meta--font-weight: 400;
+  --text-label: 0.75rem;
+  --text-label--line-height: 1rem;
+  --text-label--font-weight: 400;
+  --text-label--letter-spacing: 0.08em;
+  --text-nav: 0.6875rem;
+  --text-nav--line-height: 0.875rem;
+  --text-nav--font-weight: 500;
+
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-standard-accelerate: cubic-bezier(0.3, 0, 1, 1);
+  --ease-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --ease-emphasized-accelerate: cubic-bezier(0.3, 0, 0.8, 0.15);
+  /* Pages, tabs and the navigation marker (design-projekt.md, Bewegung), 250 ms. */
+  --ease-page: cubic-bezier(0, 0, 0.2, 1);
+}
+
+@theme inline {
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-bg: var(--c-bg);
+  --color-ink: var(--c-ink);
+  --color-mute: var(--c-mute);
+  --color-rule: var(--c-rule);
+  --color-button-bg: var(--c-button-bg);
+  --color-button-fg: var(--c-button-fg);
+  --color-accent: var(--c-accent);
+  --color-red: var(--c-red);
+  --color-on-red: var(--c-on-red);
+  --color-overlay: var(--c-overlay);
+  --color-overlay-edge: var(--c-overlay-edge);
+  --color-scrim: var(--c-scrim);
+  --color-handle: var(--c-handle);
+  /* The table and what lies on it look the same in both modes. */
+  --color-table: #1b4d3e;
+  --color-table-line: #ededea;
+  --color-table-mute: #b9c9c1;
+  --color-table-ink: #0b0b0b;
+  --color-net: #ededea;
+  --color-net-edge: #8a8a86;
+  --color-spin-top: #ff7a7a;
+  --color-spin-back: #8ec5ff;
+  --color-spin-none: #cfcfcb;
+  --color-spin-side: #b8f28a;
+}
+
+/* The only place in capitals. */
+@utility text-label {
+  text-transform: uppercase;
+}
+
+@layer base {
+  html {
+    background: var(--c-bg);
+    color: var(--c-ink);
+    font-synthesis: none;
+    font-variant-numeric: tabular-nums;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* Scroll bars as part of the design: thin, no track, in the colour of the sheet handle (SPEC 11.5). */
+  /* With a mouse only: a phone keeps its own bar, which takes no room. */
+  @media (hover: hover) and (pointer: fine) {
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      border-radius: 4px;
+      background: var(--c-handle);
+    }
+
+    ::-webkit-scrollbar-button,
+    ::-webkit-scrollbar-corner {
+      display: none;
+    }
+
+    /* Firefox. Chromium would draw its own bar with arrows if it saw these. */
+    @supports not selector(::-webkit-scrollbar) {
+      * {
+        scrollbar-width: thin;
+        scrollbar-color: var(--c-handle) transparent;
+      }
+    }
+  }
+
+  /* With large type a long word of a heading must not leave the screen. */
+  h1,
+  h2,
+  h3 {
+    overflow-wrap: break-word;
+  }
+
+  body {
+    margin: 0;
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+  }
+
+  button,
+  [role='button'],
+  summary {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: default;
+  }
+
+  /* focus-ring: 2 px in the content colour, inside the component (it shows on filled buttons too). */
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -3px;
+  }
+
+  /* A scripted focus on a surface is not a choice of the user. */
+  [tabindex='-1']:focus {
+    outline: none;
+  }
+
+  /* Press layer (design-projekt.md, Rückmeldung), driven by v-press: 8 %, 10 px corners, in 120 ms, out 250 ms. */
+  :where([data-press]) {
+    position: relative;
+    touch-action: manipulation;
+    user-select: none;
+    transition: scale 250ms var(--ease-standard);
+  }
+
+  [data-press]::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius-md);
+    background: currentColor;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 250ms var(--ease-standard);
+  }
+
+  [data-press][data-pressed]::after {
+    opacity: 0.08;
+    transition-duration: 120ms;
+  }
+
+  /* Rows of a list: the layer reaches 12 px beyond the content. */
+  [data-press~='row']::after {
+    inset: 0 -12px;
+  }
+
+  /* Navigation and tabs: the whole cell is touched, the layer keeps a margin. */
+  [data-press~='inset']::after {
+    inset: 6px 8px;
+  }
+
+  [data-press~='row']:focus-visible {
+    outline: none;
+  }
+
+  [data-press~='row']:focus-visible::before {
+    content: '';
+    position: absolute;
+    inset: 1px -11px;
+    border: 2px solid currentColor;
+    border-radius: 9px;
+    pointer-events: none;
+  }
+
+  [data-press~='scale'][data-pressed] {
+    scale: 0.97;
+    transition-duration: 120ms;
+  }
+
+  [data-press]:disabled::after,
+  [data-press][aria-disabled='true']::after {
+    content: none;
+  }
+
+  [data-press]:disabled,
+  [data-press][aria-disabled='true'] {
+    opacity: 0.38;
+    scale: none;
+  }
+
+  /* "Remove animations": everything happens at once; no state waits for the end of a movement. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      transition-delay: 0s !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

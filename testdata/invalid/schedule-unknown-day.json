@@ -1,0 +1,5 @@
+{
+  "format": 1,
+  "kind": "schedule",
+  "days": {"monday": 5, "tue": "A"}
+}

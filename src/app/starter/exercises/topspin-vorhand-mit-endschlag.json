@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "topspin-vorhand-mit-endschlag",
+  "name": "Topspin Vorhand (mit Endschlag)",
+  "category": "technique",
+  "duration": "5m",
+  "description": "Dreimal Vorhand Topspin diagonal, dann einmal parallel (Endschlag).",
+  "diagram": {
+    "arrows": [
+      {
+        "from": [65, -125],
+        "to": [-65, 125],
+        "n": 1,
+        "spin": ["top"],
+        "times": 3
+      },
+      {
+        "from": [65, -125],
+        "to": [60, 125],
+        "n": 4,
+        "spin": ["top"]
+      }
+    ]
+  }
+}

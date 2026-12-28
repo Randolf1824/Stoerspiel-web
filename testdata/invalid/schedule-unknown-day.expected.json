@@ -1,0 +1,19 @@
+{
+  "source": "schedule",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schedule.unknown_day",
+      "path": "days.monday",
+      "line": 4,
+      "column": 12
+    },
+    {
+      "severity": "error",
+      "code": "id.invalid",
+      "path": "days.tue",
+      "line": 4,
+      "column": 32
+    }
+  ]
+}

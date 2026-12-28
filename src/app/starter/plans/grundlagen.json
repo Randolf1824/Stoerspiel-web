@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "plan",
+  "id": "grundlagen",
+  "name": "Grundlagen",
+  "language": "de",
+  "description": "Beispielplan mit einer Beinarbeitsübung.",
+  "entries": [
+    {
+      "exercise": "falkenberg"
+    }
+  ]
+}

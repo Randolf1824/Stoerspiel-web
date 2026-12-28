@@ -1,0 +1,10 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.too_many",
+      "path": "diagram.strokes"
+    }
+  ]
+}

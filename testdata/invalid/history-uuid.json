@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "kind": "history",
+  "exported_at": "2026-10-22T19:30:00+02:00",
+  "entries": [
+    {
+      "uuid": "3F1C2A9E-7B4D-4E21-9C0A-1D2E3F4A5B6C",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "grundlagen",
+      "plan_name": "Grundlagen",
+      "total_duration": "10m",
+      "aborted": false,
+      "exercises": [
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "10m",
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "uuid": "3f1c2a9e-7b4d-1e21-9c0a-1d2e3f4a5b6c",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "grundlagen",
+      "plan_name": "Grundlagen",
+      "total_duration": "10m",
+      "aborted": false,
+      "exercises": [
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "10m",
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "uuid": "3f1c2a9e-7b4d-4e21-cc0a-1d2e3f4a5b6c",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "grundlagen",
+      "plan_name": "Grundlagen",
+      "total_duration": "10m",
+      "aborted": false,
+      "exercises": [
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "10m",
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "uuid": "3f1c2a9e7b4d4e219c0a1d2e3f4a5b6c",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "grundlagen",
+      "plan_name": "Grundlagen",
+      "total_duration": "10m",
+      "aborted": false,
+      "exercises": [
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "10m",
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "uuid": "{3f1c2a9e-7b4d-4e21-9c0a-1d2e3f4a5b6c}",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "grundlagen",
+      "plan_name": "Grundlagen",
+      "total_duration": "10m",
+      "aborted": false,
+      "exercises": [
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "10m",
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "uuid": "3f1c2a9e-7b4d-4e21-9c0a-1d2e3f4a5b6c\n",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "grundlagen",
+      "plan_name": "Grundlagen",
+      "total_duration": "10m",
+      "aborted": false,
+      "exercises": [
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "10m",
+          "skipped": false
+        }
+      ]
+    },
+    {
+      "uuid": "",
+      "started_at": "2026-10-21T18:05:00+02:00",
+      "plan_id": "grundlagen",
+      "plan_name": "Grundlagen",
+      "total_duration": "10m",
+      "aborted": false,
+      "exercises": [
+        {
+          "id": "falkenberg",
+          "name": "Falkenberg",
+          "active": "10m",
+          "skipped": false
+        }
+      ]
+    }
+  ]
+}

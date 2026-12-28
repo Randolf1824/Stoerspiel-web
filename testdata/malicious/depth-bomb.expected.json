@@ -1,0 +1,10 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.depth_exceeded",
+      "path": ""
+    }
+  ]
+}

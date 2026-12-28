@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "kind": "plan",
+  "id": "grundlagen",
+  "name": "Grundlagen",
+  "language": "de",
+  "description": "Erst einspielen.\nDann Beine.",
+  "entries": [
+    {
+      "exercise": "einspielen",
+      "duration": "3m",
+      "pause_after": "30s"
+    },
+    {
+      "exercise": "falkenberg",
+      "player_switch": false,
+      "pause_after": "1m"
+    },
+    {
+      "exercise": "einspielen",
+      "player_switch": true
+    }
+  ]
+}

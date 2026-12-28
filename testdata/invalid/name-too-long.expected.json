@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "string.length",
+      "path": "name",
+      "line": 5,
+      "column": 11
+    }
+  ]
+}

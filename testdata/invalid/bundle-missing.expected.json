@@ -1,0 +1,19 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.missing_field",
+      "path": "plan",
+      "line": 1,
+      "column": 1
+    },
+    {
+      "severity": "error",
+      "code": "schema.missing_field",
+      "path": "exercises",
+      "line": 1,
+      "column": 1
+    }
+  ]
+}

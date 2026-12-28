@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "mehrfach",
+  "name": "Mehrfach",
+  "category": "technique",
+  "duration": "5m",
+  "diagram": {
+    "arrows": [
+      {
+        "from": [-40, -140],
+        "to": [40, 120],
+        "n": 1,
+        "spin": ["top"],
+        "times": 2
+      },
+      {
+        "from": [40, 120],
+        "to": [-40, -110],
+        "n": 3,
+        "both": true,
+        "times": 10
+      },
+      {
+        "from": [-40, -110],
+        "to": [50, 100],
+        "n": 13,
+        "also": [15, 17]
+      }
+    ]
+  }
+}

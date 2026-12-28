@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "schupf-auf-schupf",
+  "name": "Schupf auf Schupf",
+  "category": "technique",
+  "duration": "4m",
+  "language": "de",
+  "description": "Beide schupfen mit Unterschnitt: erst Rückhand diagonal, dann Vorhand diagonal.\nFlach über das Netz und lang auf die Grundlinie spielen.",
+  "diagram": {
+    "players": {
+      "a": [0, -170],
+      "b": [0, 170]
+    },
+    "arrows": [
+      {
+        "from": [-40, -140],
+        "to": [40, 118],
+        "n": 1,
+        "hand": "bh",
+        "stroke": "push",
+        "spin": ["back"],
+        "bend": 10
+      },
+      {
+        "from": [40, 140],
+        "to": [-40, -118],
+        "n": 2,
+        "hand": "bh",
+        "stroke": "push",
+        "spin": ["back"],
+        "bend": 10
+      },
+      {
+        "from": [40, -140],
+        "to": [-40, 118],
+        "n": 3,
+        "hand": "fh",
+        "stroke": "push",
+        "spin": ["back"],
+        "bend": 10
+      },
+      {
+        "from": [-40, 140],
+        "to": [40, -118],
+        "n": 4,
+        "hand": "fh",
+        "stroke": "push",
+        "spin": ["back"],
+        "bend": 10
+      }
+    ]
+  }
+}

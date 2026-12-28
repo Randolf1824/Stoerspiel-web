@@ -1,0 +1,13 @@
+{
+  "source": "exercise",
+  "filename": "x.sync-conflict-20261213.json",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "id.filename_mismatch",
+      "path": "id",
+      "line": 4,
+      "column": 9
+    }
+  ]
+}

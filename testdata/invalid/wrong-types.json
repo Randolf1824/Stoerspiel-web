@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "x",
+  "name": 1,
+  "category": true,
+  "duration": 30,
+  "player_switch": "yes",
+  "play_styles": "attacker",
+  "language": [],
+  "description": {},
+  "diagram": []
+}

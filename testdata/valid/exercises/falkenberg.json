@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "falkenberg",
+  "name": "Falkenberg",
+  "category": "footwork",
+  "duration": "5m",
+  "player_switch": true,
+  "language": "de",
+  "description": "Klassische Beinarbeitsübung.\nRückhand, Vorhand aus der Rückhandseite, Vorhand aus der Vorhandseite.",
+  "diagram": {
+    "arrows": [
+      {
+        "from": [-40, -150],
+        "to": [-50, 100],
+        "n": 1,
+        "hand": "bh",
+        "stroke": "topspin",
+        "spin": ["top"]
+      }
+    ]
+  }
+}

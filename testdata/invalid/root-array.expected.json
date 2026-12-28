@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "json.root_not_object",
+      "path": "",
+      "line": 1,
+      "column": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "history.duplicate_uuid",
+      "path": "entries[1].uuid",
+      "line": 23,
+      "column": 15
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "array.empty",
+      "path": "entries[0].exercises",
+      "line": 13,
+      "column": 20
+    }
+  ]
+}

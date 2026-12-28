@@ -1,0 +1,12 @@
+{
+  "source": "plan",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "array.empty",
+      "path": "entries",
+      "line": 6,
+      "column": 14
+    }
+  ]
+}

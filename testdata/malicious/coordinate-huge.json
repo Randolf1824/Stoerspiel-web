@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "x",
+  "name": "X",
+  "category": "warmup",
+  "duration": "1m",
+  "diagram": {"markers": [{"pos": [2147483647, -2147483648], "label": "1"}]}
+}

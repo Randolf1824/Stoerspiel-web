@@ -1,0 +1,19 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "id.invalid",
+      "path": "entries[0].plan_id",
+      "line": 9,
+      "column": 18
+    },
+    {
+      "severity": "error",
+      "code": "id.invalid",
+      "path": "entries[0].exercises[0].id",
+      "line": 15,
+      "column": 17
+    }
+  ]
+}

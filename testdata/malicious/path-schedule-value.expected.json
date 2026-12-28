@@ -1,0 +1,12 @@
+{
+  "source": "schedule",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "id.invalid",
+      "path": "days.mon",
+      "line": 1,
+      "column": 51
+    }
+  ]
+}

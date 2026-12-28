@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "json.int_out_of_range",
+      "path": "",
+      "line": 2,
+      "column": 13
+    }
+  ]
+}

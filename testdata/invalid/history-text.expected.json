@@ -1,0 +1,47 @@
+{
+  "source": "history",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "string.length",
+      "path": "entries[0].plan_name",
+      "line": 10,
+      "column": 20
+    },
+    {
+      "severity": "error",
+      "code": "string.length",
+      "path": "entries[0].partner",
+      "line": 13,
+      "column": 18
+    },
+    {
+      "severity": "error",
+      "code": "string.length",
+      "path": "entries[0].note",
+      "line": 14,
+      "column": 15
+    },
+    {
+      "severity": "error",
+      "code": "string.length",
+      "path": "entries[0].exercises[0].name",
+      "line": 18,
+      "column": 19
+    },
+    {
+      "severity": "error",
+      "code": "string.blank",
+      "path": "entries[0].exercises[1].name",
+      "line": 24,
+      "column": 19
+    },
+    {
+      "severity": "error",
+      "code": "string.blank",
+      "path": "entries[1].plan_name",
+      "line": 34,
+      "column": 20
+    }
+  ]
+}

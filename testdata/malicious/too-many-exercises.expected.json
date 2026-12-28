@@ -1,0 +1,1012 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "security.too_many",
+      "path": "exercises",
+      "line": 5,
+      "column": 16
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[1]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[2]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[3]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[4]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[5]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[6]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[7]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[8]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[9]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[10]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[11]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[12]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[13]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[14]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[15]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[16]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[17]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[18]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[19]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[20]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[21]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[22]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[23]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[24]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[25]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[26]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[27]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[28]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[29]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[30]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[31]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[32]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[33]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[34]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[35]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[36]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[37]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[38]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[39]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[40]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[41]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[42]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[43]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[44]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[45]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[46]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[47]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[48]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[49]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[50]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[51]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[52]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[53]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[54]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[55]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[56]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[57]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[58]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[59]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[60]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[61]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[62]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[63]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[64]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[65]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[66]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[67]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[68]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[69]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[70]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[71]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[72]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[73]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[74]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[75]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[76]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[77]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[78]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[79]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[80]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[81]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[82]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[83]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[84]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[85]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[86]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[87]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[88]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[89]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[90]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[91]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[92]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[93]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[94]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[95]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[96]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[97]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[98]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[99]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[100]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[101]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[102]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[103]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[104]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[105]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[106]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[107]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[108]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[109]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[110]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[111]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[112]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[113]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[114]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[115]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[116]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[117]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[118]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[119]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[120]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[121]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[122]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[123]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[124]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[125]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[126]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[127]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[128]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[129]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[130]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[131]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[132]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[133]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[134]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[135]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[136]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[137]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[138]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[139]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[140]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[141]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[142]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[143]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[144]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[145]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[146]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[147]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[148]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[149]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[150]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[151]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[152]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[153]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[154]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[155]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[156]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[157]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[158]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[159]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[160]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[161]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[162]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[163]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[164]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[165]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[166]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[167]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[168]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[169]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[170]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[171]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[172]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[173]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[174]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[175]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[176]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[177]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[178]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[179]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[180]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[181]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[182]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[183]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[184]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[185]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[186]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[187]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[188]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[189]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[190]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[191]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[192]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[193]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[194]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[195]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[196]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[197]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[198]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[199]"
+    },
+    {
+      "severity": "warning",
+      "code": "bundle.unused_exercise",
+      "path": "exercises[200]"
+    }
+  ]
+}

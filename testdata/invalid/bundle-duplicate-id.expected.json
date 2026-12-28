@@ -1,0 +1,12 @@
+{
+  "source": "bundle",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "bundle.duplicate_id",
+      "path": "exercises[1].id",
+      "line": 7,
+      "column": 12
+    }
+  ]
+}

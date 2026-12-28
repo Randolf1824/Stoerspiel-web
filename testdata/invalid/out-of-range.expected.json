@@ -1,0 +1,40 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "value.out_of_range",
+      "path": "diagram.arrows[0].from[0]",
+      "line": 10,
+      "column": 17
+    },
+    {
+      "severity": "error",
+      "code": "value.out_of_range",
+      "path": "diagram.arrows[0].from[1]",
+      "line": 10,
+      "column": 22
+    },
+    {
+      "severity": "error",
+      "code": "value.out_of_range",
+      "path": "diagram.arrows[0].to[1]",
+      "line": 10,
+      "column": 39
+    },
+    {
+      "severity": "error",
+      "code": "value.out_of_range",
+      "path": "diagram.arrows[0].n",
+      "line": 10,
+      "column": 50
+    },
+    {
+      "severity": "error",
+      "code": "value.out_of_range",
+      "path": "diagram.arrows[0].bend",
+      "line": 10,
+      "column": 61
+    }
+  ]
+}

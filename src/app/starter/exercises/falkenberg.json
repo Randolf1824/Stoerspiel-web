@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "kind": "exercise",
+  "id": "falkenberg",
+  "name": "Falkenberg",
+  "category": "footwork",
+  "rubbers": ["inverted"],
+  "duration": "7m",
+  "language": "de",
+  "description": "A spielt drei Topspins in die Rückhandseite von B:\n1. Rückhand aus der Rückhandseite\n2. Vorhand aus der Rückhandseite (umlaufen)\n3. Vorhand aus der Vorhandseite",
+  "diagram": {
+    "players": {
+      "a": [-45, -180],
+      "b": [45, 175]
+    },
+    "arrows": [
+      {
+        "from": [66, 124],
+        "to": [-47, -122],
+        "n": 1,
+        "spin": ["top"],
+        "both": true,
+        "times": 2
+      },
+      {
+        "from": [66, 124],
+        "to": [61, -119],
+        "n": 3,
+        "spin": ["top"],
+        "both": true
+      }
+    ],
+    "strokes": [
+      {
+        "pos": [45, 131],
+        "hand": "bh",
+        "stroke": "block"
+      },
+      {
+        "pos": [-73, -97],
+        "hand": "bh",
+        "stroke": "topspin"
+      },
+      {
+        "pos": [-11, -109],
+        "hand": "fh",
+        "stroke": "topspin"
+      },
+      {
+        "pos": [88, -115],
+        "hand": "fh",
+        "stroke": "topspin"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source": "exercise",
+  "issues": [
+    {
+      "severity": "error",
+      "code": "schema.unsupported_format",
+      "path": "format",
+      "line": 2,
+      "column": 13
+    }
+  ]
+}
