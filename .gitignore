@@ -6,3 +6,8 @@ dist/
 .claude/
 CLAUDE.md
 AGENTS.md
+
+# Kept in the outer backup repository
+/SETUP.md
+/ARCHITECTURE.md
+/.gitea/

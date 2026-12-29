@@ -4,4 +4,4 @@ dist
 *.log
 tests
 testdata
-.gitea
+.github

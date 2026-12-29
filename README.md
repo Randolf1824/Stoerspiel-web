@@ -13,8 +13,7 @@ npm run build      # nach dist/
 npm run preview    # das Gebaute lokal ansehen (mit Service Worker und CSP)
 ```
 
-Service Worker und Content Security Policy gibt es nur im Build. Aufbau und Schnittstellen: `ARCHITECTURE.md`.
-
+Service Worker und Content Security Policy gibt es nur im Build.
 ## Ausliefern mit Docker
 ```bash
 docker build -t stoerspiel-web .

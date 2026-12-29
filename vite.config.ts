@@ -16,11 +16,13 @@ const CSP = "default-src 'self'; img-src 'self' data: blob:; media-src 'self' bl
 /** The policy only in the build (the dev server needs inline code), and a service worker over all built files. */
 function offline(): Plugin {
   let outDir = 'dist'
+  let base = '/'
   return {
     name: 'stoerspiel-offline',
     apply: 'build',
     configResolved(config) {
       outDir = resolve(config.root, config.build.outDir)
+      base = config.base
     },
     transformIndexHtml: () => [
       { tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: CSP }, injectTo: 'head-prepend' },
@@ -33,12 +35,14 @@ function offline(): Plugin {
         .sort()
       const hash = createHash('sha256')
       for (const file of files) hash.update(file).update(readFileSync(join(outDir, file)))
-      writeFileSync(join(outDir, 'sw.js'), serviceWorkerSource(precachePaths(files), hash.digest('hex').slice(0, 16)))
+      writeFileSync(join(outDir, 'sw.js'), serviceWorkerSource(precachePaths(files, base), hash.digest('hex').slice(0, 16), base))
     },
   }
 }
 
 export default defineConfig({
+  // A site in a folder, such as GitHub Pages of a project, gives its path here.
+  base: process.env.BASE_PATH || '/',
   plugins: [vue(), tailwindcss(), offline()],
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   // No data: URLs, which the policy above would block.

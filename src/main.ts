@@ -41,7 +41,7 @@ async function main() {
   window.addEventListener('focus', () => void app.refresh())
 
   if (import.meta.env.PROD && 'serviceWorker' in window.navigator) {
-    void window.navigator.serviceWorker.register('/sw.js')
+    void window.navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`)
   }
 }
 

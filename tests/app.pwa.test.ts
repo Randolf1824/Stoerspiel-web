@@ -12,6 +12,15 @@ describe('offline app', () => {
     expect(precachePaths(['index.html', 'assets/a.js', 'sw.js', 'icon.svg'])).toEqual(['/', '/assets/a.js', '/icon.svg'])
   })
 
+  it('keeps its addresses below the path it is served from', () => {
+    expect(precachePaths(['index.html', 'icon.svg'], '/web/')).toEqual(['/web/', '/web/icon.svg'])
+    expect(serviceWorkerSource(['/web/'], 'v1', '/web/')).toContain('request.mode === \'navigate\' ? "/web/" : request')
+  })
+
+  it('removes its own old caches only, as the origin may have other sites', () => {
+    expect(serviceWorkerSource(['/'], 'v1')).toContain("key.startsWith('stoerspiel-') && key !== CACHE")
+  })
+
   it('does not take over a running page', () => {
     const source = serviceWorkerSource(['/'], 'v1')
     expect(source).toContain('stoerspiel-v1')
@@ -25,11 +34,12 @@ describe('offline app', () => {
     expect(read('public/theme-init.js')).toContain(THEME_KEY)
   })
 
-  it('has a manifest that opens .json files and names icons that exist', () => {
+  it('has a manifest without absolute paths, which opens .json files and names icons that exist', () => {
+    expect(read('public/manifest.webmanifest')).not.toMatch(/"\/(?!json)/)
     const manifest = JSON.parse(read('public/manifest.webmanifest')) as {
       icons: { src: string }[]; file_handlers: { accept: Record<string, string[]> }[]
     }
     expect(manifest.file_handlers[0]!.accept['application/json']).toEqual(['.json'])
-    for (const icon of manifest.icons) expect(() => read(`public${icon.src}`)).not.toThrow()
+    for (const icon of manifest.icons) expect(() => read(`public/${icon.src}`)).not.toThrow()
   })
 })
