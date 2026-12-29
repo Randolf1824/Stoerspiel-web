@@ -11,7 +11,7 @@ muss diese Urheberangabe erhalten und in der Oberfläche oder Dokumentation des
 abgeleiteten Werks sichtbar nennen:
 
   "Enthält Code aus Störspiel von Randy Bartels,
-   https://gitea.home.rholab.de/Randy/Stoerspiel"
+   https://github.com/Randolf1824/Stoerspiel-web"
 
 Drittkomponenten (Web-App)
 - Vue, Vue Router, qrcode-generator, fflate, Tailwind CSS: MIT License

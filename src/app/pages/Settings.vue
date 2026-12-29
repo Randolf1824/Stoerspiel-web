@@ -21,7 +21,7 @@ import LicencesSheet from './home/LicencesSheet.vue'
 import SoundsSheet from './home/SoundsSheet.vue'
 
 /** Shown as text only (SPEC §9). */
-const REPOSITORY = 'https://gitea.home.rholab.de/Randy/Stoerspiel'
+const REPOSITORY = 'https://github.com/Randolf1824/Stoerspiel-web'
 
 const app = useApp()
 const { settings, dataFolder } = app
